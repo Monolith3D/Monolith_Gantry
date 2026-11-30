@@ -67,7 +67,7 @@ This is a performance-oriented, configurable gantry platform.
 
 **AWD:** It doesn't come at the cost of adding 20cm belt length and idlers, so input shaper scaling can be close to +100% compared to 2WD due to the truly halved effective belt length. But only when no toolhead or frame bottlenecks are limiting its scaling.
 
-**9/10mm belts:** Wider belts can offer an additional 50% input shaper scaling on top of what's described above.
+**9/10 mm belts:** For the same belt construction and effective length, stiffness in tension scales directly with width. Compared with a 6 mm belt, a 9 mm belt is 50% stiffer and a 10 mm belt is about 67% stiffer. The goal is to keep flex in the gantry, frame and toolhead small compared with belt stretch. The less those parts flex, the closer the gain in nozzle-to-bed stiffness comes to the gain in belt stiffness.
 
 ## What's the catch?
 - you have to build a well-balanced system: the increased effective belt stiffness with higher-end gantry configurations will amplify toolhead and frame rigidity issues
