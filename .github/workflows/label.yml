@@ -1,0 +1,19 @@
+# Calls the shared Monolith3D hardware auto-labeling workflow.
+name: Label
+
+on:
+  pull_request_target:
+    types: [opened, edited, reopened, synchronize, ready_for_review, converted_to_draft]
+  issues:
+    types: [opened]
+
+concurrency:
+  group: label-${{ github.event.pull_request.number || github.event.issue.number }}
+  cancel-in-progress: true
+
+jobs:
+  label:
+    permissions:
+      issues: write
+      pull-requests: write
+    uses: Monolith3D/.github/.github/workflows/label-hardware.yml@main
